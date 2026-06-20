@@ -1,0 +1,43 @@
+Question 4: File Access and I/O Investigation
+
+1. Command: echo "Application log started" > app.log
+Observation:
+Created a sample application log file.
+This file was used to investigate file access and I/O operations.
+
+2. Command: tail -f app.log
+Observation:
+Opened the log file continuously for reading.
+This simulated an application actively monitoring a log file.
+
+3. Command: lsof | grep app.log
+Observation:
+Displayed the process that had app.log open.
+This helped identify open files in the Linux system.
+
+4. The command ls -l /proc/$$/fd did not work because macOS does not provide the Linux /proc filesystem.
+As an alternative, I used ls -l /dev/fd  to observe open file descriptors on macOS. 
+
+5. Command: echo "Normal output" > output.txt
+Observation:
+Redirected standard output to a file.
+The text was written into output.txt instead of being printed on the terminal.
+
+6. Command: ls wrongfile 2> error.txt
+Observation:
+Redirected standard error to error.txt.
+The error message was saved in the file instead of appearing on the terminal.
+
+7. Command: echo "Append line" >> output.txt
+Observation:
+Appended new text to the existing output file.
+The previous content was not overwritten.
+
+8. Command: ulimit -a
+Observation:
+Displayed system resource limits for the current shell.
+These limits control resources like open files, processes, and memory usage.
+
+Conclusion:
+Linux manages file I/O using file descriptors.
+Standard output and standard error can be redirected separately, which is useful for logging and debugging.

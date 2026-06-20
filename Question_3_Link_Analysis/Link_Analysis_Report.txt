@@ -1,0 +1,45 @@
+Question 3: File System and Link Analysis
+
+1. Command: echo "This is original file" > original.txt
+Observation:
+Created an original text file with sample content.
+This file was used to create hard and symbolic links.
+
+2. Command: ln original.txt hardlink.txt
+Observation:
+Created a hard link to the original file.
+The hard link points to the same inode as the original file.
+
+3. Command: ln -s original.txt symlink.txt
+Observation:
+Created a symbolic link to the original file.
+The symbolic link stores the path of the original file.
+
+4. Command: ls -li
+Observation:
+Displayed inode numbers of files.
+The original file and hard link had the same inode, while the symbolic link had a different inode.
+
+5. Command: stat original.txt / hardlink.txt / symlink.txt
+Observation:
+Displayed detailed metadata such as inode, permissions, links, size, and timestamps.
+It helped compare hard links and symbolic links.
+
+6. Command: rm original.txt
+Observation:
+Deleted the original file.
+This tested how hard links and symbolic links behave when the original file is removed.
+
+7. Command: cat hardlink.txt
+Observation:
+The hard link still displayed the file content.
+This happened because hard links point directly to the inode.
+
+8. Command: cat symlink.txt
+Observation:
+The symbolic link failed after deleting the original file.
+This happened because symbolic links depend on the original file path.
+
+Conclusion:
+A hard link shares the same inode as the original file and continues working even after the original file is deleted.
+A symbolic link has a separate inode and breaks if the original file is deleted.

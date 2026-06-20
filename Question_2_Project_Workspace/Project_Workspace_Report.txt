@@ -1,0 +1,55 @@
+Question 2: Secure Project Workspace Setup
+
+1. Command: mkdir Secure_Project
+Observation:
+Created a secure project workspace directory.
+This directory will store project-related files and documentation.
+
+2. Command: mkdir docs src reports
+Observation:
+Created separate folders for documents, source code, and reports.
+This helps organize project files properly.
+
+3. Command: touch docs/plan.txt src/code.c reports/status.txt
+Observation:
+Created sample files inside each project folder.
+These files were used to test and modify permissions.
+
+4. Command: ls -lR
+Observation:
+Displayed the initial permissions of files and directories.
+This helped compare permissions before and after modification.
+
+5. Command: umask
+Observation:
+Displayed the default permission mask used by the system.
+Umask controls default permissions for newly created files and directories.
+
+6. Command: chmod 700 docs
+Observation:
+Only the owner can read, write, and enter the docs directory.
+This protects sensitive project documentation.
+
+7. Command: chmod 750 src
+Observation:
+Owner has full access, group has read and execute access, others have no access.
+This protects source code from unauthorized users.
+
+8. Command: chmod 740 reports
+Observation:
+Owner has full access, group can read, and others have no access.
+This allows controlled access to report files.
+
+9. Command: chmod 600 docs/plan.txt
+Observation:
+Only the owner can read and write the file.
+This protects confidential project planning data.
+
+10. Command: ls -lR
+Observation:
+Displayed updated permissions after chmod commands.
+The permissions became more secure than the default permissions.
+
+Conclusion:
+File permissions protect project data by controlling who can read, write, or execute files.
+Restricting access reduces the chance of accidental changes or unauthorized access.

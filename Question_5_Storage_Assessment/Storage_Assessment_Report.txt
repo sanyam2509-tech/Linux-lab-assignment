@@ -1,0 +1,41 @@
+Question 5: Storage Health Assessment and Documentation
+
+1. Command: diskutil list
+Observation:
+This command displayed available storage devices, partitions, and APFS containers on macOS.
+It was used as the macOS alternative to the Linux lsblk command.
+
+2. Command: mount
+Observation:
+This command displayed mounted file systems.
+It showed which storage volumes are currently attached and accessible.
+
+3. Command: df -h
+Observation:
+This command displayed disk usage in human-readable format.
+It showed total space, used space, available space, and mount points.
+
+4. Command: df -i
+Observation:
+This command displayed inode utilization.
+Inodes represent file system objects such as files and directories.
+
+5. Command: du -sh .
+Observation:
+This command displayed the total size of the current directory.
+It helped check how much storage the assignment folder is using.
+
+Storage Health Observations:
+The system storage devices and mounted file systems were successfully identified.
+Disk usage and inode usage were checked using df commands.
+The current assignment folder was using limited storage space.
+
+Recommendations:
+1. Regularly monitor disk usage using df -h.
+2. Check inode usage using df -i.
+3. Remove unnecessary temporary files.
+4. Archive old files and logs.
+5. Keep project files organized in separate directories.
+
+Note:
+Since this activity was performed on macOS, diskutil list was used instead of lsblk.

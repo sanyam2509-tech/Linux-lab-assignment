@@ -1,0 +1,31 @@
+Question 1: Linux Environment Verification
+
+1. Command: whoami
+Observation:
+This command displayed the current logged-in username.
+It confirms which user account is being used in the Linux environment.
+
+2. Command: groups
+Observation:
+This command displayed the groups associated with the current user.
+Groups help define access permissions for files and system resources.
+
+3. Command: echo $SHELL
+Observation:
+This command displayed the current shell being used.
+The shell acts as an interface between the user and the Linux operating system.
+
+4. Command: pwd
+Observation:
+This command displayed the present working directory.
+It helped confirm the current location in the file system.
+
+5. Command: ls -la
+Observation:
+This command listed all files and directories, including hidden files.
+It also showed permissions, ownership, size, and modification details.
+
+6. Command: ping -c 4 google.com
+Observation:
+This command tested network connectivity.
+Successful replies confirmed that the system was connected to the network.

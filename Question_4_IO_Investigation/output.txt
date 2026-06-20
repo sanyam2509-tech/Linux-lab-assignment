@@ -1,0 +1,2 @@
+Normal output
+Append line
